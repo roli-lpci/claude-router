@@ -21,12 +21,25 @@ Claude teams overspend on Sonnet or Opus because nobody has a fast, repeatable w
 
 ## Install
 
-Requires: Python 3.10+, `requests`, `numpy`, and [Ollama](https://ollama.com) running locally with nomic-embed-text.
+Install the CLI with [the Hermes Labs Homebrew tap](https://github.com/hermes-labs-ai/homebrew-tap) on macOS.
+
+```bash
+brew install hermes-labs-ai/tap/claude-router
+```
+
+Install from PyPI with Python 3.10 or newer.
 
 ```bash
 pip install claude-router
+```
+
+With [Ollama](https://ollama.com) running locally, pull the embedding model before the first run.
+
+```bash
 ollama pull nomic-embed-text
 ```
+
+See [Quick start](#quick-start) for the CLI example. To import `ClaudeRouter` in your own Python environment, use the PyPI install above.
 
 ```python
 from claude_router import ClaudeRouter
