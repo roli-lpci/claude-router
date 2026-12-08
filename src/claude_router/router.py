@@ -364,6 +364,16 @@ def _cli():
         print(f"claude-router {__version__}")
         return
 
+    if len(sys.argv) > 1 and sys.argv[1] in ("--help", "-h"):
+        print(
+            "Usage: claude-router PROMPT\n"
+            "       claude-router --eval [cases.json]\n"
+            "       claude-router --version\n"
+            "       claude-router --help | -h\n"
+            "Run claude-router with no arguments for a demo."
+        )
+        return
+
     router = ClaudeRouter()
 
     if len(sys.argv) > 1 and sys.argv[1] == "--eval":
