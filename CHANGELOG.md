@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `claude-router --help` and `-h` print usage without starting the router or contacting Ollama.
+
 ## v1.1.1 — 2026-09-12
 
 Documentation-only patch release, so the PyPI project page carries the corrected README.

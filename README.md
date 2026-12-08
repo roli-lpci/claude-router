@@ -122,6 +122,8 @@ claude-router "Write a blog post about Q2 results"
 python -c "from importlib.metadata import version; print(version('claude-router'))"   # prints the installed release (the `--version` flag exists only in source checkouts newer than 1.1.1; on the released wheel it would be routed as a prompt)
 ```
 
+In an editable install from the current source, run `claude-router --help` to list the CLI options.
+
 From a source checkout without installing, `python router.py "..."` runs the same router.
 
 ## How it works
